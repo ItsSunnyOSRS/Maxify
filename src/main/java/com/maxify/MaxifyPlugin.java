@@ -22,7 +22,7 @@ import net.runelite.client.plugins.Plugin;
 import net.runelite.client.plugins.PluginDescriptor;
 
 @PluginDescriptor(name = "Maxify", description = "Cosmetically replace capes and quivers with max cape appearances",
-    tags = {"cape", "max", "fashion", "quiver"}, enabledByDefault = false)
+    tags = {"cape", "max", "fashion", "quiver"})
 public class MaxifyPlugin extends Plugin
 {
     @Inject private Client client;
